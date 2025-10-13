@@ -17,7 +17,7 @@ export function HeroSection() {
           {/* Left Content */}
           <div className="relative z-10 space-y-8">
             <p className="text-sm uppercase tracking-widest text-muted-foreground font-medium">
-              HELLO! My name IS SAMWEL jane
+              HELLO! My name IS SAMWEL JANE
             </p>
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
