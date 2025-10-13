@@ -160,7 +160,7 @@ const projects = [
     company: "Ministry of Health Somalia & Statistics Sweden",
     description:
       "Customized data analytics training program for 25 health ministry staff, significantly improving data literacy.",
-    images: ["/Corporate Training.jpg"],
+    images: ["/images/Corporate Training.jpg"],
     technologies: ["Power BI", "Excel", "Statistical Methods", "Training Delivery"],
     features: [
       "Designed curriculum for health data analytics",
