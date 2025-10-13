@@ -26,7 +26,7 @@ const socialActivities = [
       },
       {
         content:
-          "Our Business Management System for MSMEs is making real impact! The Smart Business Health Score feature is helping small businesses in Kenya make data-driven decisions. Innovation meets social impact. 💡",
+          "Our Business Management System for MSMEs is making real impact! The Smart Business Health Score feature will help small businesses in Kenya make data-driven decisions. Innovation meets social impact. 💡",
         date: "2 weeks ago",
         engagement: { likes: 92, comments: 18, shares: 24 },
         type: "project",

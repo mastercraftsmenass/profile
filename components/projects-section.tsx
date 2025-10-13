@@ -48,7 +48,7 @@ const projects = [
     company: "Global Peace Chain - Kenya (Host & Organizer)",
     description:
       "Successfully hosted and coordinated a major international summit bringing together global leaders to discuss peace, sustainability, and the UN SDGs.",
-    images: ["/international-conference-summit.jpg"],
+    images: ["/images/International Global Peace Summit Kenya 2023.jpg"],
     technologies: ["Event Management", "Stakeholder Coordination", "Logistics", "International Relations"],
     features: [
       "Hosted 94 international delegates from multiple countries",
@@ -68,7 +68,7 @@ const projects = [
     company: "State Department for Youth Affairs (Secretary - Working Team)",
     description:
       "Led the coordination and planning of the Youth Connekt Africa Summit, managing stakeholder engagement and fundraising initiatives.",
-    images: ["/youth-summit-conference.jpg"],
+    images: ["/images/Youth Connekt Africa Summit.jpg"],
     technologies: ["Project Management", "Stakeholder Engagement", "Fundraising", "Strategic Planning"],
     features: [
       "Prepared YCA roadmap and provisional program",
@@ -140,7 +140,7 @@ const projects = [
     company: "ILO Certified Training",
     description:
       "Facilitated comprehensive entrepreneurship training program based on ILO's Start Your Business methodology, empowering aspiring entrepreneurs with practical business planning skills.",
-    images: ["/images/facilitator-poster.jpg"],
+    images: ["/images/SYI TRAINING.jpg"],
     technologies: ["ILO Methodology", "Business Planning", "Financial Literacy", "Entrepreneurship Training"],
     features: [
       "Delivered 5-day intensive training on business fundamentals",
@@ -160,7 +160,7 @@ const projects = [
     company: "Ministry of Health Somalia & Statistics Sweden",
     description:
       "Customized data analytics training program for 25 health ministry staff, significantly improving data literacy.",
-    images: ["/data-analytics-training-workshop.jpg"],
+    images: ["/Corporate Training.jpg"],
     technologies: ["Power BI", "Excel", "Statistical Methods", "Training Delivery"],
     features: [
       "Designed curriculum for health data analytics",
@@ -175,7 +175,7 @@ const projects = [
     status: "Ongoing",
     category: "Farming" as ProjectCategory,
     period: "July 2025 - Present",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Commercial production of dania (coriander) with focus on quality leafy greens for local markets using sustainable farming practices.",
     images: ["/images/dania-farming.jpg"],
@@ -195,10 +195,12 @@ const projects = [
     status: "Ongoing",
     category: "Farming" as ProjectCategory,
     period: "July 2025 - Present",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Specialized cultivation of thorn melon (kiwano), a high-value exotic fruit with growing market demand in urban centers.",
-    images: ["/images/thorn-melon-ripe.jpg", "/images/thorn-melon-field.webp"],
+    images: [
+      "/images/thorn-melon-ripe.jpg", 
+      "/images/thorn-melon-field.webp"],
     technologies: ["Specialty Crop Management", "Organic Farming", "Value Addition", "Export Market Access"],
     features: [
       "Cultivation of exotic high-value crop for premium markets",
@@ -215,7 +217,7 @@ const projects = [
     status: "Ongoing",
     category: "Farming" as ProjectCategory,
     period: "July 2025 - Present",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Commercial carrot farming with focus on quality production, proper land preparation, and efficient irrigation systems.",
     images: [
@@ -241,10 +243,12 @@ const projects = [
     status: "Ongoing",
     category: "Farming" as ProjectCategory,
     period: "July 2025 - Present",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Large-scale cucumber production using modern farming techniques with trellising systems for optimal yield and quality.",
-    images: ["/images/cucumber-field.jpg", "/images/cucumber-harvest.jpg"],
+    images: [
+      "/images/cucumber-field.jpg", 
+      "/images/cucumber-harvest.jpg"],
     technologies: ["Trellising Systems", "Drip Irrigation", "Integrated Pest Management", "Market Linkages"],
     features: [
       "Implemented vertical farming with support structures",
@@ -261,7 +265,7 @@ const projects = [
     status: "Ongoing",
     category: "Farming" as ProjectCategory,
     period: "July 2025 - Present",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Cassava cultivation as a staple crop with focus on improved varieties for both food security and commercial value.",
     images: ["/images/farm-preparation.jpg"],
@@ -281,7 +285,7 @@ const projects = [
     status: "Completed",
     category: "Farming" as ProjectCategory,
     period: "March 2025 - July 2025",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Successfully completed maize farming season with focus on food security and market surplus for commercial sale.",
     images: ["/images/maize-farming.jpg"],
@@ -301,10 +305,15 @@ const projects = [
     status: "Completed",
     category: "Farming" as ProjectCategory,
     period: "September 2024 - April 2025",
-    company: "Agricultural Enterprise",
+    company: "SusJua Farm",
     description:
       "Completed french beans farming project targeting export market with focus on quality standards and timely delivery.",
-    images: ["/images/french-beans-field.jpg"],
+    images: [
+      "/images/french-beans-field.jpg",
+      "/images/french-har.jpg",
+      "/images/french watering.jpg",
+      "/images/french harvest.mp4"],
+  
     technologies: ["Export Standards", "Quality Control", "Contract Farming", "Cold Chain Management"],
     features: [
       "Production meeting export quality standards",
