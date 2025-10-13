@@ -47,6 +47,16 @@ const speakingEngagements: SpeakingEngagement[] = [
     topics: ["Tourism Data Analytics", "Regional Development", "Digital Marketing"],
     images: ["/images/panel-tourism-kisumu.jpg", "/images/tourism-panel.jpg"],
   },
+{
+    title: "Introduction to  Data Science",
+    event: "Virtual (Zoom)",
+    location: "Virtual Event",
+    date: "September 18, 2024",
+    description:
+      "Hosted an engaging zoom discussion on getting started into data science to be able to  navigating unlocking insights from data",
+    topics: ["Career Development", "Data Science Skills", "Tech Industry Insights"],
+    images: ["/images/facilitator-poster.jpg"],
+  },
   {
     title: "Decoding Tech Careers in Data Science",
     event: "X Space (Twitter Space)",
