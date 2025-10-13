@@ -43,12 +43,12 @@ const education = [
   },
   {
     degree: "Kenya Certificate of Secondary Education (KCSE)",
-    institution: "Kiamaina Secondary / Maryland Mountain High School",
+    institution: "Kiamaina Secondary School",
     location: "Kenya",
     period: "January 2010 - November 2014",
     type: "Secondary Education",
     description:
-      "Completed secondary education with focus on sciences and mathematics, providing strong foundation for technical studies.",
+      "Completed secondary education.",
     coursework: ["Mathematics", "Physics", "Chemistry", "Biology", "English", "Kiswahili"],
     skills: ["Scientific Foundation", "Mathematical Analysis", "Critical Thinking", "Problem Solving"],
   },
