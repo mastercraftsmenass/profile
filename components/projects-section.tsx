@@ -268,7 +268,14 @@ const projects = [
     company: "SusJua Farm",
     description:
       "Cassava cultivation as a staple crop with focus on improved varieties for both food security and commercial value.",
-    images: ["/images/farm-preparation.jpg"],
+    images: [
+      "/images/cassava5.jpg",
+      "/images/cassava2.jpg",
+      "/images/cassava3.jpg",
+      "/images/cassava4.jpg",
+      "/images/cassava1.jpg",
+
+    ],
     technologies: ["Improved Varieties", "Intercropping", "Value Chain Development", "Food Security"],
     features: [
       "Cultivation of improved cassava varieties",
