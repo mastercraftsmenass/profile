@@ -269,11 +269,12 @@ const projects = [
     description:
       "Cassava cultivation as a staple crop with focus on improved varieties for both food security and commercial value.",
     images: [
-      "/images/cassava5.jpg",
+      "/images/cassava6.jpg",
       "/images/cassava2.jpg",
       "/images/cassava3.jpg",
       "/images/cassava4.jpg",
       "/images/cassava1.jpg",
+      "/images/cassava5.jpg"
 
     ],
     technologies: ["Improved Varieties", "Intercropping", "Value Chain Development", "Food Security"],
